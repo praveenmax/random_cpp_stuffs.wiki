@@ -8,8 +8,8 @@ Welcome to the random_cpp_stuffs wiki!
 _to the left and every positive number to the right. Take into account that the order of these_
 _elements among the same group(positive or negative) into the array doesn't care._
 
-_Eg:_
-_Input: [1,2,3,-1,-2,-3] Output: [-2,-1,-3,2,3,1]_
+  _Eg:_
+    _Input: [1,2,3,-1,-2,-3] Output: [-2,-1,-3,2,3,1]_
 
 4. _ An array A contains all the integers from 0 through N, except for one number which is missing._
   _Can you write a method to find that number?_
